@@ -5,6 +5,8 @@ import star_dull_icon from '../Assets/star_dull_icon.png';
 import { ShopContext } from '../../context/Shopcontext';
 
 const ProductDisplay  = (props) => {
+
+
     const {product} = props;
     const {addToCart}  = useContext(ShopContext);
   return (
@@ -38,7 +40,7 @@ const ProductDisplay  = (props) => {
                 A light weight, usually knitted, pullover shirt, close filters and with 
                 a round neckline and short sleeves, worn as an undershirt or outer garment.
              </div>
-             <div className="productdisplay-right-size">
+             <div className="productdisplay-right-sizes">
                 <h1>select size</h1>
                 <div className="productdisplay-right-size">
                     <div>S</div>
@@ -48,7 +50,7 @@ const ProductDisplay  = (props) => {
                     <div>XXl</div>
                 </div>
              </div>
-             <button onClick={()=>addToCart(product.id)}>ADD TO CART</button>
+             <button onClick={()=>{addToCart(product.id)}}>ADD TO CART</button>
              <p className='productdisplay-right-category'><span>Category : </span> women, T-shirt,crop top </p>
              <p className='productdisplay-right-category'><span>Tags : </span> Modern, T-shirt,crop top </p>
         </div>

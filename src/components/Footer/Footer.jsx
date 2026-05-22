@@ -15,11 +15,11 @@ export const Footer = () => {
         <p>SHOPPER</p>
        </div>
        <ul className="footer-links">
-            <l1>Company</l1>
-            <l1>Products</l1>
-            <l1>Offices</l1>
-            <l1>About</l1>
-            <l1>Contact</l1>
+            <li>Company</li>
+            <li>Products</li>
+            <li>Offices</li>
+            <li>About</li>
+            <li>Contact</li>
        </ul>
        <div className="footer-social-icon">
             <div className="footer-icons-container">
